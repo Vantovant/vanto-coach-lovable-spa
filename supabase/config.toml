@@ -1,0 +1,5 @@
+[project]
+id = "ngctjqgqzrcldrrzfxsi"
+
+[functions.process-transcript]
+verify_jwt = false
